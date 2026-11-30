@@ -5,14 +5,14 @@ The goal of this repository is to strengthen my problem-solving skill and prepar
 <br>
 ## 📚 Topics Covered so far--->
 <br>
-- Java Programming Basics
-- Patterns and Basic Mathematics
-- Recursion
-- Arrays
-- Sorting Algorithms
-- Binary Search
-- Binary Search on Answers
-- 2D Arrays and Matrix Problems
+- Java Programming Basics<br>
+- Patterns and Basic Mathematics<br>
+- Recursion<br>
+- Arrays<br>
+- Sorting Algorithms<br>
+- Binary Search<br>
+- Binary Search on Answers<br>
+- 2D Arrays and Matrix Problems<br>
 - Hashing
 <br>
 This repository is continuously updated as I learn new concepts and solve more problems.
