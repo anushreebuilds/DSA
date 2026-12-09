@@ -1,4 +1,3 @@
-package arrayhard;
 
 
 public class merge_sortedArrays{

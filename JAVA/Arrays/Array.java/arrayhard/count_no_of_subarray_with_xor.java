@@ -1,4 +1,3 @@
-package arrayhard;
 import java.util.*;
 public class count_no_of_subarray_with_xor {
     public static int bruteforce(int nums[],int x){

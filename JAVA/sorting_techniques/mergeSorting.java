@@ -1,4 +1,3 @@
-package sorting_techniques;
 import java.util.ArrayList;
 
 public class mergeSorting {

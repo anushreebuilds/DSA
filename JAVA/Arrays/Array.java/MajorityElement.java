@@ -1,3 +1,4 @@
+
 import java.util.*;
 public class MajorityElement {
     public static int bruteforce(int arr[]){

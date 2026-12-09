@@ -1,4 +1,3 @@
-package sorting_techniques;
 
 public class insertionSorting {
     public static void main(String[] args) {

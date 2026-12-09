@@ -1,4 +1,3 @@
-package JAVA.recursion_basics;
 
 public class print_sum {
     public static void main(String[] args) {

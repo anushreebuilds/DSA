@@ -1,4 +1,3 @@
-package JAVA.binary_Search_2d;
 
 public class search_in2D_matrix2 {
     public static boolean bruteforce(int matrix[][],int target){

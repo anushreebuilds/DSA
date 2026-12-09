@@ -3,10 +3,15 @@ public class floor_ceil {
         int floor=-1;
         int ceil=-1;
         for(int i=0;i<nums.length;i++){
-            if(nums[i]<=target){
+            if(nums[i]==target){
                 floor=nums[i];
-            }else if(nums[i]>=target && ceil==-1){
                 ceil=nums[i];
+                break;
+            }else if(nums[i]<target){
+                floor=nums[i];
+            }else{
+                ceil=nums[i];
+                break;
             }
         }
          return new int[]{floor,ceil};
@@ -19,13 +24,16 @@ public class floor_ceil {
         int right=nums.length-1;
         while(left<=right){
             int mid=left+(right-left)/2;
-           
-                
-             if(nums[mid]>=target){
-                ceil=mid;
+            if(target==nums[mid]){
+                floor=nums[mid];
+                ceil=nums[mid];
+                break;
+            }
+            else if(nums[mid]>target){
+                ceil=nums[mid];
                 right=mid-1;
             }else{
-                floor=mid;
+                floor=nums[mid];
                 left=mid+1;
             }
         }
@@ -33,9 +41,9 @@ public class floor_ceil {
 
     }
     public static void main(String[] args) {
-        int nums[]={1,2,2,2,4,4};
-        int target=3;
-        System.out.println("returns indices");
+        int nums[]={1,2,2,3,4,4};
+        int target=0;
+        System.out.println("returns values");
         int result[]=optimal(nums,target);
         for(int i=0;i<result.length;i++){
             System.out.println(result[i]);

@@ -1,4 +1,3 @@
-package JAVA.binary_Search_2d;
 
 public class rowWithMax1s {
      public static int bruteforce(int[][] arr) {

@@ -1,4 +1,3 @@
-package recursion_basics;
 
 public class print_something {
     public static void main(String[] args) {

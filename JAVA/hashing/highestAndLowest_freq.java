@@ -1,4 +1,3 @@
-package JAVA.hashing;
 import java.util.*;
 
 public class highestAndLowest_freq {

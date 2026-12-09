@@ -1,4 +1,3 @@
-package JAVA.binary_search;
 
 public class lowerbound {
     public static int bruteforce(int nums[],int target){

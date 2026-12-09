@@ -1,4 +1,3 @@
-package JAVA.patterns;
 // ---------------------------------patterns are with respective with strivers sheet---------------------------------------------
 public class easy {
 

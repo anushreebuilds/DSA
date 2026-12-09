@@ -1,4 +1,3 @@
-package JAVA.hashing;
 
 public class character_hashing {
     public static void main(String[] args) {

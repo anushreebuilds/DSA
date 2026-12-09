@@ -1,4 +1,3 @@
-package JAVA.Basics;
 
 public class amrstrong {
     public static void main(String[] args) {

@@ -1,4 +1,3 @@
-package arrayhard;
 
 public class max_product_subarray {
      public static int bruteforce(int[] nums) {

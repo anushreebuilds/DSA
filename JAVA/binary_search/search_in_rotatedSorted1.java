@@ -10,7 +10,7 @@ public class search_in_rotatedSorted1 {
     public static int optimal(int nums[],int target){
         int left=0;
         int right=nums.length-1;
-        int idx=-1;
+       
         while(left<=right){
             int mid=left+(right-left)/2;
             if(nums[mid]==target)
@@ -31,7 +31,7 @@ public class search_in_rotatedSorted1 {
                 }
             }
         }
-        return idx;
+        return -1;
     }
     public static void main(String[] args) {
         int nums[]={6,7,8,1,2,3,4,5};

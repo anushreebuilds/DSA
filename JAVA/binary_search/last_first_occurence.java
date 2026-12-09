@@ -13,7 +13,7 @@ public class last_first_occurence {
         System.out.println("first:" + first + " last:"+last);
     }
     public static int[] optimal_modified_binarySearch_Approach(int nums[],int target){
-         int left=0;
+        int left=0;
         int right=nums.length-1;
         int first=-1;
        

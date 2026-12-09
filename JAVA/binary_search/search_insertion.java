@@ -1,4 +1,3 @@
-package JAVA.binary_search;
 
 public class search_insertion {
     public static int bruteforce(int nums[],int x){

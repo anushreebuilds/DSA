@@ -1,4 +1,3 @@
-package Two_Pointer;
 import java.util.*;
 public class Move_Zeros {
     public static void main(String[] args) {

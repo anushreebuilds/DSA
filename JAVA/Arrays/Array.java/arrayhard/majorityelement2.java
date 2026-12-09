@@ -1,5 +1,4 @@
 
-package arrayhard;
 import java.util.*;
 
 public class majorityelement2 {

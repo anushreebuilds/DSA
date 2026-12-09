@@ -1,4 +1,3 @@
-package Array_Manipulation;
 import java.util.*;
 
 public class rightrotateby1 {

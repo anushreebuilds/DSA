@@ -1,4 +1,3 @@
-package JAVA.binary_search;
 
 public class search_target {
     public static int binarysearch(int nums[],int k){

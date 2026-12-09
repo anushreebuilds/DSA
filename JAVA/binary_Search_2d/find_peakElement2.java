@@ -1,4 +1,3 @@
-package JAVA.binary_Search_2d;
 
 public class find_peakElement2 {
      public static void bruteforce(int[][] mat) {

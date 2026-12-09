@@ -11,7 +11,7 @@ public class search_in_rotatedSorted2 {
     public static boolean optimal(int[] nums, int target) {
         int left=0;
         int right=nums.length-1;
-        boolean found=false;
+        
         while(left<=right){
             int mid=left +(right-left)/2;
             if(nums[mid]==target){
@@ -40,11 +40,11 @@ public class search_in_rotatedSorted2 {
             }
         }
         
-        return found;
+        return false;
     }
     
     public static void main(String[] args) {
-        int nums[]={3,3,3,3,3,3,1,2,2,2,3};
+        int nums[]={3,3,3,3,2,2,2,2,3};
         int target=1;
 
         System.out.println(bruteforce(nums, target));

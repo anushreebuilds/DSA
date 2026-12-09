@@ -1,4 +1,3 @@
-package JAVA.Basics;
 
 public class reverse {
     public static void onlyapproach(int n){

@@ -1,4 +1,3 @@
-package JAVA.binary_Search_2d;
 import java.util.*;
 
 public class matrix_median {

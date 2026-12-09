@@ -1,4 +1,3 @@
-package recursion_basics;
 
 public class print_1_to_n {
     public static void main(String[] args) {

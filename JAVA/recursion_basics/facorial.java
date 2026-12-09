@@ -1,4 +1,3 @@
-package JAVA.recursion_basics;
 
 public class facorial {
     public static void main(String[] args) {

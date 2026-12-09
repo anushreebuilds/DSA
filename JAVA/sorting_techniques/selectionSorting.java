@@ -1,4 +1,3 @@
-package sorting_techniques;
 
 public class selectionSorting {
    public static void main(String[] args) {

@@ -1,4 +1,3 @@
-package JAVA.Basics;
 
 public class divisiors {
     public static void main(String[] args) {

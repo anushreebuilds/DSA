@@ -1,4 +1,3 @@
-package arrayhard;
 import java.util.*;
 
 public class merge_intervals {
